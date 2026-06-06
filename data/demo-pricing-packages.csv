@@ -1,0 +1,5 @@
+package,starting_price,currency,best_for,included
+Essential,75,USD,"Quick single-task bookings","Standard appointment slot | Email confirmation | Basic support"
+Plus,149,USD,"Multi-step service visits","Longer appointment window | Add-on options | Follow-up support | Before/after notes"
+Premium,299,USD,"Custom or recurring service needs","Priority scheduling | Custom quote review | Dedicated coordinator | Reminder sequence"
+

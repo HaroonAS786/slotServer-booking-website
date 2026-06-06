@@ -1,0 +1,10 @@
+service,category,starting_price,currency,duration,ideal_for,short_description,booking_type
+Standard Home Cleaning,Cleaning,89,USD,2 hours,Homes and apartments,"Recurring or one-time cleaning for everyday spaces.",Direct booking
+Deep Cleaning,Cleaning,189,USD,4 hours,Move-in and seasonal cleaning,"Detailed top-to-bottom cleaning for high-effort jobs.",Quote or booking
+HVAC Tune-Up,HVAC,129,USD,90 minutes,Homeowners and landlords,"Preventive inspection, airflow check, and performance recommendations.",Direct booking
+Plumbing Repair Visit,Plumbing,95,USD,60 minutes,Leaks and fixture issues,"Diagnostic visit for leaks, clogs, fixtures, and minor repair needs.",Quote or booking
+Pest Control Treatment,Pest Control,149,USD,90 minutes,Homes and offices,"Interior and exterior pest inspection with targeted treatment.",Direct booking
+Lawn Care Visit,Lawn Care,75,USD,90 minutes,Yards and gardens,"Mowing, edging, trimming, and cleanup.",Direct booking
+Salon Consultation,Salon and Beauty,45,USD,30 minutes,Beauty clients,"Provider consultation for treatment planning and availability.",Direct booking
+Business Consultation,Consulting,120,USD,60 minutes,Professionals and founders,"One-on-one consultation for service planning and expert advice.",Direct booking
+
